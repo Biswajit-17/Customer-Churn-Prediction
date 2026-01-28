@@ -1,0 +1,16 @@
+# Ignore the virtual environment
+venv311/
+env/
+
+# Ignore Python cache files
+__pycache__/
+*.pyc
+
+# Ignore Jupyter Notebook checkpoints
+.ipynb_checkpoints/
+
+# Ignore Mac system files
+.DS_Store
+
+# Optional: Ignore large data files if you want (For this project, keeping data is okay)
+# data/
